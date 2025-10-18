@@ -3,7 +3,7 @@
 ![Build](https://img.shields.io/badge/build-passing-brightgreen)
 [![License](https://img.shields.io/badge/license-MIT-blue)](https://opensource.org/licenses/MIT)
 
-**Bambu Preset Tool** is a handy tool for calculating values like retraction distance based on calibration results. It then puts those calculated values into the config files for processes and filaments for bambu studio. Only works for bambu printers within bambu studio.
+**Bambu Preset Tool** is a handy tool for calculating values like retraction distance based on calibration results. It then puts those calculated values into the config files for processes and filaments for bambu studio. Only works for bambu printers within bambu studio. This project is a one off thing and is abandoned.
 
 ## Features
 add description of what is done with preset files
